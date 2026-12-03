@@ -5,6 +5,14 @@ DSH Web 客户端插件：给「回答完成、点开看过、但还没处理」
 
 详见 [docs/DETAIL.md](docs/DETAIL.md)。
 
+## 安装
+
+1. 打开 DSH Web 的 **插件** 页 → **添加插件**，选择本仓库目录（整个包，不是 `client.js`）。
+   Agent 也可以直接调 `plugin_manager` 的 `install_bundle`，目标传这个目录的绝对路径。
+2. 刷新页面：侧边栏出现「会话待办 N」，窗口右下角出现待办浮球（可拖动）。
+
+要求：DSH Web（0.2.x）profile；插件状态只存在浏览器 `localStorage`，不写会话日志、不发网络请求。
+
 ## 结构
 
 - `index.js` — host 半边，空实现；只用于让同一包的 Client 模块进入 Web 启动图。
@@ -14,6 +22,7 @@ DSH Web 客户端插件：给「回答完成、点开看过、但还没处理」
 - `cordis.patch.yml` — bundle 补丁层，插入 `session-inbox` 行。
 - `locale/{zh,en}.json` — 插件管理页的标题与描述（`meta.detail` 指向 docs/DETAIL.md）。
 - `icon.svg` — 插件图标。
+- `LICENSE` — MIT。
 
 ## 开发
 
