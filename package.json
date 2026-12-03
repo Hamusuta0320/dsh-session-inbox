@@ -1,0 +1,43 @@
+{
+  "name": "@dsh-local/dsh-session-inbox",
+  "version": "0.5.2",
+  "private": true,
+  "type": "module",
+  "description": "Session inbox: remembers finished-but-unhandled sessions after you open them, so you can come back later.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "session",
+    "todo",
+    "reminder"
+  ],
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  }
+}

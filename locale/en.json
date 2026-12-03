@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session inbox",
+    "description": "Keeps a to-do mark on sessions whose answer you opened but did not act on, with a badge on the session row, a mark-handled button, and an inbox page listing everything still waiting.",
+    "detail": "docs/DETAIL.md"
+  }
+}

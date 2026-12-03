@@ -1,0 +1,3 @@
+- insert:
+    - id: session-inbox
+      name: '@dsh-local/dsh-session-inbox'
