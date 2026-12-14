@@ -1,6 +1,6 @@
 {
   "name": "@dsh-local/dsh-session-inbox",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "private": true,
   "type": "module",
   "description": "Session inbox: remembers finished-but-unhandled sessions after you open them, so you can come back later.",

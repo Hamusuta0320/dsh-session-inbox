@@ -1270,7 +1270,11 @@ window.__ModuleLoader__.load({
     }
 
     // ── plugin ──────────────────────────────────────────────────────────────
-    const inject = ['sessions', 'uiSession', 'workspaces', 'uiWorkspace', 'layout', 'slots', 'locale', 'contextMenus']
+    // `uiSession.sessionStatus` is a dotted property contributed by the
+    // dsh-client-ui-session-status plugin, so it needs its own entry next to
+    // the `uiSession` service: DSH 0.3.0 refuses a property access whose exact
+    // path is not declared in inject.
+    const inject = ['sessions', 'uiSession', 'uiSession.sessionStatus', 'workspaces', 'uiWorkspace', 'layout', 'slots', 'locale', 'contextMenus']
 
     function apply(ctx) {
       const t = ctx.locale.bind(NS)
